@@ -1,0 +1,1 @@
+I have noticed that when I open a new tab from the links to photos/index/id, the images load perfectly fine and in the correct order. But when I left-click and directly go to the page, the photos are lumped together at the bottom of the screen instead.
