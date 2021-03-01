@@ -1,1 +1,3 @@
-I have noticed that when I open a new tab from the links to photos/index/id, the images load perfectly fine and in the correct order. But when I left-click and directly go to the page, the photos are lumped together at the bottom of the screen instead.
+Everything on the application seems to work perfectly fine. You can traverse to user's pages from users/index by clicking on their ID. You can also traverse to a commenters page from photos/index/id by clicking on their name. All of this was displayed in the videos.
+
+I'm not 100% sure about how S3 works. I've created a bucket, filled it with images, and linked it to the EC2 instance, but I'm not completely sure if its showing the S3 images or locally saved ones instead.
