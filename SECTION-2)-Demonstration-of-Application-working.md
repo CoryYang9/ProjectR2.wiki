@@ -1,0 +1,2 @@
+SHOW A SEPERATE SCREEN SHOT FOR each new screen a user sees in using your application on the EC2 deployment featuring YOUR personal Docker Container in YOUR AWS account (not a group mates) --everything is individual work except figuring out how to make a container (you make your own do not share a container)
+SHOW A SEPARATE SCREEN SHOT(s) showing the useage inside the Amazon AWS console
